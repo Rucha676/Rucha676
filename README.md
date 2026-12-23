@@ -1,4 +1,4 @@
-<h1 align="center">Hi , I'm Rucha K</h1>
+<h1 align="center">Hi , I'm Rucha </h1>
 <h3 align="center">A Third Year ENTC Engineering Student</h3>
 
 -  I’m currently learning **ENTC Engineering**
