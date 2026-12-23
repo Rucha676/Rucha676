@@ -3,9 +3,7 @@
 
 -  I’m currently learning **ENTC Engineering**
 
--  How to reach me **ruchagk2006@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: **ruchagk2006@gmail.com** </h3>
 <p align="left">
 </p>
 
